@@ -1,0 +1,12 @@
+<header class="header">
+    <div class="container header__inner">
+        <a routerLink="/" class="logo">Sparkle<span>Wash</span></a>
+        <button class="menu-btn" (click)="toggleMenu()">Menu</button>
+        <nav class="nav" [class.open]="menuOpen()">
+            <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+                (click)="closeMenu()">Home</a>
+            <a routerLink="/services" routerLinkActive="active" (click)="closeMenu()">Services</a>
+            <a routerLink="/my-bookings" routerLinkActive="active" (click)="closeMenu()">My Bookings</a>
+        </nav>
+    </div>
+</header>
